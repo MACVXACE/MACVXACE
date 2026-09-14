@@ -1,4 +1,4 @@
-# MACE(VARUN)
+# MACE
 
 Independent Researcher specializing in biophysics, bio-integrated communication networks, and adaptive signal processing.
 
