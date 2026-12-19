@@ -1,6 +1,6 @@
 #  MACVXACE
 
-Independent researcher,India. Open tools and pre-registered audits for EEG and biosignal research.
+Independent researcher, India. Open tools and pre-registered audits for EEG and biosignal research.
 
 ## Verified work
 
