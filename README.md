@@ -1,4 +1,8 @@
-#  MACVXACE
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/masthead-light.svg">
+  <img alt="MACVXACE: an alpha-band EEG trace whose four marked troughs carry the four flagship results below" src="assets/masthead-light.svg" width="100%">
+</picture>
 
 Independent researcher, India. Open tools and pre-registered audits for EEG and biosignal research.
 
@@ -14,7 +18,7 @@ Independent researcher, India. Open tools and pre-registered audits for EEG and 
 ## Upstream contributions
 
 - Merged: [mne-python#14673](https://github.com/mne-tools/mne-python/pull/14673) (anonymize docs: annotations are not changed) · [edfio#121](https://github.com/the-siesta-group/edfio/pull/121) (anonymize docs: fields left unchanged) · [mne-bids#1749](https://github.com/mne-tools/mne-bids/pull/1749) (`.fif` symlink fix in `read_raw_bids`)
-- Open: [mne-bids#1745](https://github.com/mne-tools/mne-bids/issues/1745) (`anonymize` keeps annotation text; a maintainer agreed to a docstring note and a warning)
+- Open: [mne-bids#1745](https://github.com/mne-tools/mne-bids/issues/1745) (`anonymize` keeps annotation text; a maintainer agreed to a docstring note and a warning) · PR [mne-bids#1766](https://github.com/mne-tools/mne-bids/pull/1766) (warning + docstring, in review)
 
 ## Current research: Human Body Communication (EQS-HBC)
 
