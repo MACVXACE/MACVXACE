@@ -2,7 +2,7 @@
 
 Independent researcher in India. I write tools that test whether software and datasets do what their documentation says: EEG and EDF/BDF files, EEG decoding evaluations, protein-structure readers and JSON Schema compilers. Results come from committed data and scripts, and several of them are negative.
 
-[ORCID 0009-0008-3604-7579](https://orcid.org/0009-0008-3604-7579) · [Zenodo: BDN-04 Alpha](https://doi.org/10.5281/zenodo.19699441) · [Essays](https://nepentheaporia.substack.com)
+[ORCID 0009-0008-3604-7579](https://orcid.org/0009-0008-3604-7579) · [Zenodo: BDN-04 Alpha](https://doi.org/10.5281/zenodo.19699441)
 
 ## Tools
 
@@ -36,7 +36,6 @@ Independent researcher in India. I write tools that test whether software and da
 | outlines-core | [Issue #316](https://github.com/dottxt-ai/outlines-core/issues/316): `prefixItems` rejects shorter arrays | Open (issue only) |
 | OpenEEGBench | [Issue #52](https://github.com/braindecode/OpenEEGBench/issues/52): `faced` declares 9 classes, 8 present | Open |
 
-## Research and writing
+## Research
 
 - Preprint source: [OpenNeuro EEG/iEEG header census](https://github.com/MACVXACE/edf-privacy-audit/blob/main/paper/main.pdf) (560 datasets listed, 150 with EDF/BDF). Its earlier `*_scans.tsv` result is withdrawn in the current version.
-- Essays: [Nepenthe Aporia](https://nepentheaporia.substack.com).
