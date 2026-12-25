@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Plate I: three animated scientific studies. A noisy signal behind a smooth wave with its minimum tracked; an octahedral complex turning inside an icosahedral shell with one ligand position marked missing; a finite-state machine whose accepted path is traced by a moving packet.">
+</picture>
+
 # Varun Bajpai
 
 Independent researcher in India. I write tools that test whether software and datasets do what their documentation says: EEG and EDF/BDF files, EEG decoding evaluations, protein-structure readers and JSON Schema compilers. Results come from committed data and scripts, and several of them are negative.
