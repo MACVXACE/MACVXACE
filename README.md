@@ -21,16 +21,16 @@ Independent researcher in India. I write tools that test whether software and da
 | [verdictlint](https://github.com/MACVXACE/verdictlint) | Whether a GitHub Actions check can stay green when its command fails. On 549 repositories not used for tuning, 40 of 53 error-level findings were worth fixing; the labels come from the AI assistant used to build it, and no maintainer has confirmed one. | [npm 1.0.0](https://www.npmjs.com/package/verdictlint) · Action `@v1` | [Workbench](https://macvxace.github.io/verdictlint/) |
 | [bdn04-digital-twin](https://github.com/MACVXACE/bdn04-digital-twin) | Simulation, not hardware: when an adaptive canceller beats a matched filter on an electro-quasistatic body-channel link. With an in-band 490 kHz tone, the matched filter made 7,520 bit errors in 19,990 bits; RLS and DCD-RLS made 0. | [Release v1.0.0](https://github.com/MACVXACE/bdn04-digital-twin/releases/tag/v1.0.0) | [Browser simulator](https://macvxace.github.io/bdn04-digital-twin/) |
 
-## Pre-registered studies
+## Studies
 
-- [phaselock](https://github.com/MACVXACE/phaselock): on 40 held-out subjects ([OSF 4r79m](https://osf.io/4r79m)), my fixed-point alpha-trough trigger ranked 5th of 7 and was 4.2° worse than calibrated ecHT. [Demo](https://macvxace.github.io/phaselock/)
-- [ubm-stroke-audit](https://github.com/MACVXACE/ubm-stroke-audit): Meta's frozen Universal Brain Model on 47 acute-stroke patients. 3 of 8 conditions showed a small signal, best 54.41% balanced accuracy (leave-one-subject-out). [DOI 10.5281/zenodo.25125074](https://doi.org/10.5281/zenodo.25125074)
-- [dcd-rls-eeg](https://github.com/MACVXACE/dcd-rls-eeg): integer ridge DCD-RLS beat NLMS in 17 of 18 semi-synthetic cells; on 23 real PhysioNet recordings the pre-registered test failed (−2.116 dB vs NLMS).
+- [phaselock](https://github.com/MACVXACE/phaselock), pre-registered: on 40 held-out subjects ([OSF 4r79m](https://osf.io/4r79m)), my fixed-point alpha-trough trigger ranked 5th of 7 and was 4.2° worse than calibrated ecHT. [Demo](https://macvxace.github.io/phaselock/)
+- [ubm-stroke-audit](https://github.com/MACVXACE/ubm-stroke-audit), pre-registered: Meta's frozen Universal Brain Model on 47 acute-stroke patients. 3 of 8 conditions showed a small signal, best 54.41% balanced accuracy (leave-one-subject-out). [DOI 10.5281/zenodo.25125074](https://doi.org/10.5281/zenodo.25125074)
+- [dcd-rls-eeg](https://github.com/MACVXACE/dcd-rls-eeg), not publicly registered: integer ridge DCD-RLS beat NLMS in 17 of 18 semi-synthetic cells; on 23 real PhysioNet recordings the pre-specified test failed (−2.116 dB vs NLMS).
 - [roshni](https://github.com/MACVXACE/roshni), team of three: offline diabetic-eye triage reached AUC 0.911 at unseen hospitals, but sensitivity fell to 56.1% at the frozen cut-off, so each clinic must re-set it. [Demo](https://macvxace.github.io/roshni/web/)
 
 ## Upstream contributions
 
-| Project | Item | Status (2026-12-25) |
+| Project | Item | Status (2026-12-31) |
 | :-- | :-- | :-- |
 | mne-python | [PR #14673](https://github.com/mne-tools/mne-python/pull/14673): `anonymize` does not check annotations (docs) | Merged |
 | edfio | [PR #121](https://github.com/the-siesta-group/edfio/pull/121): fields `Edf.anonymize` leaves unchanged (docs) | Merged |
@@ -44,4 +44,5 @@ Independent researcher in India. I write tools that test whether software and da
 
 ## Research
 
+- Dataset: [dobara](https://github.com/MACVXACE/dobara), 164 findings from 28 CAG audits of 13 State and Union Territory fire services in India, with 260 quotes tied to pages of the source reports. [Site](https://macvxace.github.io/dobara/)
 - Preprint source: [OpenNeuro EEG/iEEG header census](https://github.com/MACVXACE/edf-privacy-audit/blob/main/paper/main.pdf) (560 datasets listed, 150 with EDF/BDF). Its earlier `*_scans.tsv` result is withdrawn in the current version.
